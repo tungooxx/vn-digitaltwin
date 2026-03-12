@@ -10,7 +10,7 @@ repository = ""
 "omni.kit.uiapp" = {}
 "omni.usd" = {}
 "omni.kit.commands" = {}
-# "omni.kit.viewport.window" = {}  # Requires RTX GPU
+"omni.kit.viewport.window" = {}
 "vn.digitaltwin.data" = {}
 "vn.digitaltwin.usd_utils" = {}
 
