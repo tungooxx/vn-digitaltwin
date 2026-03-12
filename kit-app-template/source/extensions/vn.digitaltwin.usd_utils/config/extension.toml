@@ -1,0 +1,26 @@
+[package]
+title = "Vietnam Digital Twin - USD Scene Utilities"
+version = "0.1.0"
+description = "USD/OpenUSD utilities for generating and managing Vietnam building scenes from GeoJSON and BIM data"
+category = "Digital Twin"
+keywords = ["digital-twin", "vietnam", "usd", "scene", "building", "geojson"]
+
+[dependencies]
+"omni.usd" = {}
+"omni.kit.commands" = {}
+"omni.kit.primitive.mesh" = {}
+
+[settings]
+exts."vn.digitaltwin.usd_utils".geojson_scale = 1000.0
+exts."vn.digitaltwin.usd_utils".default_building_height_per_floor = 3.2
+exts."vn.digitaltwin.usd_utils".coordinate_origin_lat = 21.0285
+exts."vn.digitaltwin.usd_utils".coordinate_origin_lon = 105.8542
+
+[[python.module]]
+name = "vn.digitaltwin.usd_utils"
+
+[[test]]
+dependencies = [
+    "omni.kit.test",
+]
+args = []

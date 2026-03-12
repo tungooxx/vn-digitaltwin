@@ -1,0 +1,109 @@
+{
+  "systems": {
+    "hvac": {
+      "name": "HVAC (Heating, Ventilation, Air Conditioning)",
+      "name_vi": "He thong HVAC",
+      "subsystems": [
+        {"id": "chiller", "name": "Chiller Plant", "unit": "kW", "typical_range": [100, 5000]},
+        {"id": "ahu", "name": "Air Handling Unit", "unit": "CFM", "typical_range": [1000, 50000]},
+        {"id": "fcu", "name": "Fan Coil Unit", "unit": "per_floor", "typical_range": [4, 20]},
+        {"id": "cooling_tower", "name": "Cooling Tower", "unit": "tons", "typical_range": [50, 2000]},
+        {"id": "vrf", "name": "VRF System", "unit": "HP", "typical_range": [10, 100]}
+      ],
+      "sensors": [
+        {"type": "temperature", "unit": "C", "normal_range": [22, 28]},
+        {"type": "humidity", "unit": "%", "normal_range": [40, 70]},
+        {"type": "co2", "unit": "ppm", "normal_range": [400, 1000]},
+        {"type": "airflow", "unit": "CFM", "normal_range": [0, 5000]}
+      ]
+    },
+    "electrical": {
+      "name": "Electrical System",
+      "name_vi": "He thong dien",
+      "subsystems": [
+        {"id": "main_switchboard", "name": "Main Switchboard", "unit": "A", "typical_range": [400, 6000]},
+        {"id": "transformer", "name": "Transformer", "unit": "kVA", "typical_range": [500, 5000]},
+        {"id": "generator", "name": "Backup Generator", "unit": "kVA", "typical_range": [200, 3000]},
+        {"id": "ups", "name": "UPS System", "unit": "kVA", "typical_range": [10, 500]},
+        {"id": "solar", "name": "Solar PV", "unit": "kWp", "typical_range": [10, 500]},
+        {"id": "lighting", "name": "Lighting Control", "unit": "zones", "typical_range": [1, 50]}
+      ],
+      "sensors": [
+        {"type": "voltage", "unit": "V", "normal_range": [210, 240]},
+        {"type": "current", "unit": "A", "normal_range": [0, 1000]},
+        {"type": "power_factor", "unit": "", "normal_range": [0.85, 1.0]},
+        {"type": "energy", "unit": "kWh", "normal_range": [0, 100000]}
+      ]
+    },
+    "plumbing": {
+      "name": "Plumbing & Water",
+      "name_vi": "He thong nuoc",
+      "subsystems": [
+        {"id": "domestic_water", "name": "Domestic Water Supply", "unit": "m3/day", "typical_range": [10, 500]},
+        {"id": "hot_water", "name": "Hot Water System", "unit": "liters", "typical_range": [500, 10000]},
+        {"id": "drainage", "name": "Drainage & Sewage", "unit": "m3/day", "typical_range": [10, 500]},
+        {"id": "rainwater", "name": "Rainwater Harvesting", "unit": "m3", "typical_range": [5, 100]},
+        {"id": "fire_suppression", "name": "Fire Suppression", "unit": "bar", "typical_range": [3, 10]}
+      ],
+      "sensors": [
+        {"type": "water_pressure", "unit": "bar", "normal_range": [2, 6]},
+        {"type": "flow_rate", "unit": "L/min", "normal_range": [0, 500]},
+        {"type": "water_temperature", "unit": "C", "normal_range": [20, 65]},
+        {"type": "water_level", "unit": "%", "normal_range": [20, 90]}
+      ]
+    },
+    "fire_safety": {
+      "name": "Fire Safety System",
+      "name_vi": "He thong phong chay chua chay",
+      "subsystems": [
+        {"id": "smoke_detectors", "name": "Smoke Detectors", "unit": "count", "typical_range": [50, 2000]},
+        {"id": "sprinklers", "name": "Sprinkler System", "unit": "zones", "typical_range": [5, 100]},
+        {"id": "fire_alarm", "name": "Fire Alarm Panel", "unit": "zones", "typical_range": [10, 200]},
+        {"id": "emergency_lighting", "name": "Emergency Lighting", "unit": "count", "typical_range": [50, 500]},
+        {"id": "fire_pumps", "name": "Fire Pump Station", "unit": "HP", "typical_range": [30, 200]}
+      ],
+      "sensors": [
+        {"type": "smoke", "unit": "obscuration/m", "normal_range": [0, 0.1]},
+        {"type": "heat", "unit": "C", "normal_range": [15, 40]},
+        {"type": "sprinkler_pressure", "unit": "bar", "normal_range": [3, 8]}
+      ]
+    },
+    "elevator": {
+      "name": "Vertical Transportation",
+      "name_vi": "He thong thang may",
+      "subsystems": [
+        {"id": "passenger_elevator", "name": "Passenger Elevator", "unit": "kg", "typical_range": [630, 2500]},
+        {"id": "service_elevator", "name": "Service Elevator", "unit": "kg", "typical_range": [1000, 5000]},
+        {"id": "escalator", "name": "Escalator", "unit": "count", "typical_range": [2, 20]}
+      ],
+      "sensors": [
+        {"type": "door_status", "unit": "open/closed", "normal_range": [0, 1]},
+        {"type": "load", "unit": "kg", "normal_range": [0, 2500]},
+        {"type": "speed", "unit": "m/s", "normal_range": [1, 6]},
+        {"type": "floor_position", "unit": "floor", "normal_range": [-3, 80]}
+      ]
+    },
+    "security": {
+      "name": "Security & Access Control",
+      "name_vi": "He thong an ninh",
+      "subsystems": [
+        {"id": "cctv", "name": "CCTV System", "unit": "cameras", "typical_range": [20, 500]},
+        {"id": "access_control", "name": "Access Control", "unit": "doors", "typical_range": [10, 200]},
+        {"id": "intercom", "name": "Intercom System", "unit": "stations", "typical_range": [5, 100]},
+        {"id": "parking", "name": "Parking Management", "unit": "spaces", "typical_range": [50, 2000]}
+      ],
+      "sensors": [
+        {"type": "motion", "unit": "detected", "normal_range": [0, 1]},
+        {"type": "door_contact", "unit": "open/closed", "normal_range": [0, 1]},
+        {"type": "occupancy", "unit": "persons", "normal_range": [0, 5000]}
+      ]
+    }
+  },
+  "iot_protocols": [
+    {"name": "MQTT", "port": 1883, "use_case": "Sensor telemetry"},
+    {"name": "BACnet", "port": 47808, "use_case": "Building automation"},
+    {"name": "Modbus TCP", "port": 502, "use_case": "Industrial equipment"},
+    {"name": "OPC UA", "port": 4840, "use_case": "Industrial IoT"},
+    {"name": "LoRaWAN", "port": null, "use_case": "Low-power wide-area sensors"}
+  ]
+}

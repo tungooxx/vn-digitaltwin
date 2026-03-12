@@ -1,0 +1,161 @@
+{
+  "provinces": [
+    {
+      "id": "VN-HN",
+      "name": "Ha Noi",
+      "name_vi": "Ha Noi",
+      "origin": {"lat": 21.0285, "lon": 105.8542},
+      "population": 8500000,
+      "area_km2": 3358.6,
+      "building_count": 1850,
+      "landmark_buildings": [
+        "Lotte Center Hanoi",
+        "Keangnam Landmark 72",
+        "Vincom Center Ba Trieu",
+        "Vietcombank Tower"
+      ],
+      "districts": [
+        {"name": "Hoan Kiem", "type": "commercial", "density": "high"},
+        {"name": "Ba Dinh", "type": "government", "density": "medium"},
+        {"name": "Dong Da", "type": "mixed", "density": "high"},
+        {"name": "Hai Ba Trung", "type": "commercial", "density": "high"},
+        {"name": "Cau Giay", "type": "mixed", "density": "high"},
+        {"name": "Tay Ho", "type": "residential", "density": "medium"},
+        {"name": "Long Bien", "type": "industrial", "density": "medium"}
+      ],
+      "climate_risks": ["flooding", "heatwave", "typhoon"],
+      "building_code": "QCVN 03:2022/BXD"
+    },
+    {
+      "id": "VN-HCM",
+      "name": "Ho Chi Minh City",
+      "name_vi": "TP. Ho Chi Minh",
+      "origin": {"lat": 10.7769, "lon": 106.7009},
+      "population": 9500000,
+      "area_km2": 2061.0,
+      "building_count": 2400,
+      "landmark_buildings": [
+        "Landmark 81",
+        "Bitexco Financial Tower",
+        "Vinhomes Central Park",
+        "Saigon Centre"
+      ],
+      "districts": [
+        {"name": "District 1", "type": "commercial", "density": "high"},
+        {"name": "District 2 (Thu Duc)", "type": "mixed", "density": "high"},
+        {"name": "District 7", "type": "residential", "density": "high"},
+        {"name": "Binh Thanh", "type": "mixed", "density": "high"},
+        {"name": "Thu Duc City", "type": "mixed", "density": "medium"},
+        {"name": "Binh Tan", "type": "industrial", "density": "medium"},
+        {"name": "District 4", "type": "residential", "density": "high"}
+      ],
+      "climate_risks": ["flooding", "heatwave", "sea_level_rise"],
+      "building_code": "QCVN 03:2022/BXD"
+    },
+    {
+      "id": "VN-DN",
+      "name": "Da Nang",
+      "name_vi": "Da Nang",
+      "origin": {"lat": 16.0544, "lon": 108.2022},
+      "population": 1200000,
+      "area_km2": 1285.4,
+      "building_count": 450,
+      "landmark_buildings": [
+        "Novotel Danang Premier",
+        "Azura Tower",
+        "Danang Administration Center"
+      ],
+      "districts": [
+        {"name": "Hai Chau", "type": "commercial", "density": "high"},
+        {"name": "Thanh Khe", "type": "residential", "density": "medium"},
+        {"name": "Son Tra", "type": "mixed", "density": "medium"},
+        {"name": "Ngu Hanh Son", "type": "residential", "density": "low"},
+        {"name": "Lien Chieu", "type": "industrial", "density": "medium"}
+      ],
+      "climate_risks": ["typhoon", "flooding", "landslide"],
+      "building_code": "QCVN 03:2022/BXD"
+    },
+    {
+      "id": "VN-QN",
+      "name": "Quang Nam",
+      "name_vi": "Quang Nam",
+      "origin": {"lat": 15.8794, "lon": 108.3350},
+      "population": 1500000,
+      "area_km2": 10438.4,
+      "building_count": 280,
+      "landmark_buildings": [
+        "Hoi An Ancient Town Heritage",
+        "Quang Nam Provincial Office"
+      ],
+      "districts": [
+        {"name": "Tam Ky", "type": "government", "density": "medium"},
+        {"name": "Hoi An", "type": "cultural", "density": "low"},
+        {"name": "Dien Ban", "type": "industrial", "density": "medium"},
+        {"name": "Dai Loc", "type": "residential", "density": "low"}
+      ],
+      "climate_risks": ["typhoon", "flooding", "landslide"],
+      "building_code": "QCVN 03:2022/BXD"
+    },
+    {
+      "id": "VN-MD",
+      "name": "Mekong Delta",
+      "name_vi": "Dong bang song Cuu Long",
+      "origin": {"lat": 10.0452, "lon": 105.7469},
+      "population": 17500000,
+      "area_km2": 40548.2,
+      "building_count": 520,
+      "landmark_buildings": [
+        "Can Tho Bridge Tower",
+        "Ninh Kieu Riverside Complex"
+      ],
+      "districts": [
+        {"name": "Can Tho City", "type": "commercial", "density": "medium"},
+        {"name": "Ninh Kieu", "type": "mixed", "density": "medium"},
+        {"name": "Cai Rang", "type": "commercial", "density": "low"},
+        {"name": "Binh Thuy", "type": "residential", "density": "low"}
+      ],
+      "climate_risks": ["flooding", "sea_level_rise", "saltwater_intrusion"],
+      "building_code": "QCVN 03:2022/BXD"
+    },
+    {
+      "id": "VN-LC",
+      "name": "Lao Cai",
+      "name_vi": "Lao Cai",
+      "origin": {"lat": 22.3380, "lon": 103.8440},
+      "population": 750000,
+      "area_km2": 6383.9,
+      "building_count": 180,
+      "landmark_buildings": [
+        "Sa Pa Town Center",
+        "Lao Cai Border Gate"
+      ],
+      "districts": [
+        {"name": "Lao Cai City", "type": "commercial", "density": "medium"},
+        {"name": "Sa Pa", "type": "cultural", "density": "low"},
+        {"name": "Bat Xat", "type": "residential", "density": "low"},
+        {"name": "Bao Thang", "type": "industrial", "density": "low"}
+      ],
+      "climate_risks": ["landslide", "cold_wave", "flooding"],
+      "building_code": "QCVN 03:2022/BXD"
+    }
+  ],
+  "building_types": {
+    "residential": {"color": "#B3D9F2", "icon": "home", "max_floors_default": 25},
+    "commercial": {"color": "#4D80CC", "icon": "office", "max_floors_default": 50},
+    "industrial": {"color": "#998C80", "icon": "factory", "max_floors_default": 4},
+    "mixed": {"color": "#80B399", "icon": "building", "max_floors_default": 40},
+    "government": {"color": "#B399CC", "icon": "landmark", "max_floors_default": 20},
+    "healthcare": {"color": "#E64D4D", "icon": "hospital", "max_floors_default": 15},
+    "education": {"color": "#E6CC4D", "icon": "school", "max_floors_default": 8},
+    "cultural": {"color": "#E69933", "icon": "museum", "max_floors_default": 5}
+  },
+  "vietnam_building_codes": [
+    {"code": "QCVN 03:2022/BXD", "name": "Building Height & Density", "category": "planning"},
+    {"code": "QCVN 06:2022/BXD", "name": "Fire Safety for Buildings", "category": "safety"},
+    {"code": "QCVN 09:2017/BXD", "name": "Energy Efficiency in Buildings", "category": "energy"},
+    {"code": "QCVN 02:2022/BXD", "name": "Structural Design Standards", "category": "structural"},
+    {"code": "TCVN 9386:2012", "name": "Seismic Design for Buildings", "category": "structural"},
+    {"code": "TCVN 2622:1995", "name": "Fire Prevention for Buildings", "category": "safety"},
+    {"code": "QCVN 04:2021/BXD", "name": "Accessibility Standards", "category": "accessibility"}
+  ]
+}

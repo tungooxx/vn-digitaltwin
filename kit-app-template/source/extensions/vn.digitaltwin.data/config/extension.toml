@@ -1,0 +1,29 @@
+[package]
+title = "Vietnam Digital Twin - Data Service"
+version = "0.1.0"
+description = "Data bridge connecting Omniverse to the ASEAN Resilience Twin FastAPI backend, IoT sensors, and BIM data"
+category = "Digital Twin"
+keywords = ["digital-twin", "vietnam", "data", "iot", "api", "bim"]
+
+[dependencies]
+"omni.kit.uiapp" = {}
+"omni.services.core" = {}
+"omni.services.transport.server.http" = {}
+"omni.usd" = {}
+"omni.kit.commands" = {}
+
+[settings]
+exts."vn.digitaltwin.data".api_base_url = "http://localhost:8888"
+exts."vn.digitaltwin.data".default_province = "VN-HN"
+exts."vn.digitaltwin.data".update_interval_seconds = 10
+exts."vn.digitaltwin.data".iot_mqtt_broker = ""
+exts."vn.digitaltwin.data".bim_ifc_path = ""
+
+[[python.module]]
+name = "vn.digitaltwin.data"
+
+[[test]]
+dependencies = [
+    "omni.kit.test",
+]
+args = []

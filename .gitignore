@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite3
+data/*.db
+
+# Omniverse Kit build artifacts
+kit-app-template/_build/
+kit-app-template/_compiler/
+kit-app-template/_repo/
+kit-app-template/.claude/
+kit-app-template/tools/
+kit-app-template/readme-assets/
+kit-app-template/SECURITY.md
+kit-app-template/PRODUCT_TERMS_OMNIVERSE
+kit-app-template/.git.bak/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Images (large binary files)
+*.png
+*.jpg
+*.jpeg
+*.ico

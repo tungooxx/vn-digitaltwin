@@ -1,0 +1,29 @@
+[package]
+title = "Vietnam Digital Twin - Building Planning & Operations"
+version = "0.1.0"
+description = "Main UI extension for Vietnam building digital twin - planning, monitoring, and operations management"
+category = "Digital Twin"
+keywords = ["digital-twin", "vietnam", "building", "planning", "operations", "BIM"]
+repository = ""
+
+[dependencies]
+"omni.kit.uiapp" = {}
+"omni.usd" = {}
+"omni.kit.commands" = {}
+# "omni.kit.viewport.window" = {}  # Requires RTX GPU
+"vn.digitaltwin.data" = {}
+"vn.digitaltwin.usd_utils" = {}
+
+[settings]
+exts."vn.digitaltwin.building".show_on_startup = true
+exts."vn.digitaltwin.building".default_view = "overview"
+
+[[python.module]]
+name = "vn.digitaltwin.building"
+
+[[test]]
+dependencies = [
+    "omni.kit.test",
+    "omni.kit.ui_test"
+]
+args = []
